@@ -1,1 +1,0 @@
-function e(e,t,n){return e?e[`${t}_${n}`]??e[`${t}_en`]??e[t]??``:``}var t=`https://script.google.com/macros/s/AKfycbz0z7CubVal6FD7tm_WhWwMd9m9YeFIQ6B4acWRYBeC-SoRA3X5M7Y9P0KFDmS8YKnjng/exec`;function n(e){return`${t}?sheet=${encodeURIComponent(e)}`}export{n,e as r,t};
